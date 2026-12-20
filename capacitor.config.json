@@ -1,0 +1,8 @@
+{
+  "appId": "com.focusflow.app",
+  "appName": "FocusFlow",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
